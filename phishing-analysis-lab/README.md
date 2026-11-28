@@ -39,8 +39,6 @@ DKIM	PASS – signed by azoajqsq.google.zenvirothrive[.]biz, not walmart.com
 DMARC	FAIL
 Sending IPs	72.18.82[.]103 (reverse DNS: bottlegame.uol.com[.]br), 216.244.76[.]116 (efianalytics[.]com)
 
-Email 1 headers
-
 Key point: SPF and DKIM passing does not make an email safe. The scammer owns zenvirothrive.biz, so the checks pass for their own domain. Nothing was signed by Walmart. The word "google" at the front of the domain is a trick; reading the domain right to left shows the real domain is zenvirothrive.biz.
 
 Link and Redirect Analysis
@@ -54,8 +52,6 @@ karlona[.]com/rd/... – bounced 3 times (HTTP 307 → 307 → 301) to shake off
 goohoa[.]com/...?sub1=8&sub2=234-22715&sub3=4-3535258-105578 – final landing page
 
 The sub1, sub2 and sub3 values are affiliate tracking parameters. The ID 3535258 appears in the sender address, the link and the final URL, so the scammer would know exactly which email address clicked.
-
-Email 1 redirects
 
 Red Flags
 Misspelled brand name in the display name
@@ -83,8 +79,6 @@ DMARC	FAIL
 Sending IPs	173.242.48[.]17 (reverse DNS: bottlegame.uol.com[.]br), 216.244.76[.]116 (efianalytics[.]com)
 Delivery delay	About 26 hours
 
-Email 2 headers
-
 Key point: The email body was Base64-encoded, so the links couldn't be read in the raw source. Scammers do this so simple filters can't scan the content. The encoded body can be decoded with CyberChef's From Base64 recipe.
 
 Link and Redirect Analysis
@@ -100,8 +94,6 @@ rbeb.ytrack11[.]com/?s1=... – click-tracking server (HTTP 301)
 google[.]com – harmless final page
 
 The chain ended at Google this time, while Email 1's chain ended at goohoa.com. This shows the operation uses a Traffic Distribution System (TDS): one starting link sends visitors to different places. Sending a scanner to a harmless page is called cloaking; the scan ran from Poland, so the system likely decided the visitor was a bot or in the wrong country.
-
-Email 2 redirects
 
 Red Flags
 Random gibberish sender address
