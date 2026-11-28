@@ -24,9 +24,6 @@ Followed the full redirect chain to the final landing page.
 Compared the two emails to see if they came from the same source (campaign correlation).
 Gave a verdict and recommended actions for each email.
 Email 1 – Fake Walmart E-Bike Prize
-
-Email 1 body
-
 Header Analysis
 Field	Finding
 Subject	🎉Big Congratulations! You have won a Walmart E-Bike 🎁✔ ___05052
@@ -63,9 +60,6 @@ Server hostname doesn't match the sending domain
 Abuse of Google Cloud Storage to hide the real destination
 Verdict: Malicious (phishing / fake prize scam)
 Email 2 – Gambling "100 Free Spins" Lure
-
-Email 2 body
-
 Header Analysis
 Field	Finding
 Subject	100 Free Spins, Instant Access #8247
