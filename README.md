@@ -8,6 +8,7 @@ Hands-on labs I'm building while studying for a career as a SOC (Security Operat
 |---|---|
 | [Active Directory (AD) Home Lab](active-directory-lab/) | Complete |
 | [Phishing Email Analysis](phishing-analysis-lab/) | Complete |
+| [Wazuh SIEM (Security Information and Event Management) Lab](wazuh-siem-lab/) | Complete |
 | Windows Event Log Detection | Planned |
 | Python Log Analyzer | Planned |
 | PostgreSQL Security Log Database | Planned |
